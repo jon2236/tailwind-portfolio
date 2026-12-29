@@ -41,7 +41,7 @@ const academicExperiences = [
     date: "2024",
     description:
     "Adquirí los fundamentos de la programación y los conceptos iniciales de la Programación Orientada a Objetos (POO).",
-    technologies: ["Python", "Java"]
+    technologies: ["Python", "Java", "SQL"]
     },
     {
     title: "Tecnicatura en Programación - Segundo año - UTN",
@@ -49,7 +49,7 @@ const academicExperiences = [
     location: "Argentina, Buenos Aires, Avellaneda",
     date: "2025",
     description: "Adquirí los fundamentos como Desarrollador Web, aplicando conocimientos para el desarrollo de interfaces y para la creación de aplicaciones del lado del servidor.",
-    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js"]
+    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "TypeScript", "MongoDB"]
     }
 ];
 
