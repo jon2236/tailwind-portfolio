@@ -33,25 +33,7 @@ redes.forEach(item =>(
 ))
 
 
-const academicExperiences = [
-    {
-    title: "Tecnicatura en Programación - Primer año - UTN",
-    institution: "UTN-FRA (Universidad Tecnológica Nacional)",
-    location: "Argentina, Buenos Aires, Avellaneda",
-    date: "2024",
-    description:
-    "Adquirí los fundamentos de la programación y los conceptos iniciales de la Programación Orientada a Objetos (POO).",
-    technologies: ["Python", "Java", "SQL"]
-    },
-    {
-    title: "Tecnicatura en Programación - Segundo año - UTN",
-    institution: "UTN-FRA (Universidad Tecnológica Nacional)",
-    location: "Argentina, Buenos Aires, Avellaneda",
-    date: "2025",
-    description: "Adquirí los fundamentos como Desarrollador Web, aplicando conocimientos para el desarrollo de interfaces y para la creación de aplicaciones del lado del servidor.",
-    technologies: ["HTML", "CSS", "JavaScript", "Node.js", "Express.js", "TypeScript", "MongoDB"]
-    }
-];
+
 
 const professionalExperiences = [
     {
@@ -132,9 +114,41 @@ function ExperienceCard(exp) {
 
 const academicContainer = document.getElementById("academic-cards");
 
-academicExperiences.forEach(exp => {
-    academicContainer.innerHTML += ExperienceCard(exp);
-});
+const techGroups = [
+    ["Lenguajes", ["Python", "Java", "JavaScript", "TypeScript"]],
+    ["Web", ["HTML", "CSS", "Node.js", "Angular", "Express.js"]],
+    ["Bases de datos", ["SQL", "MongoDB"]],
+    ["Complementos", ["Metodología de sistemas", "Gestión de desarrollo software"]]
+];
+
+academicContainer.innerHTML = `
+    <article class="w-full max-w-3xl mx-4 border-2 border-y-gray-900 p-4">
+        <h1 class="text-teal-50 font-bold text-xl mb-2">Tecnicatura Universitaria en Programación</h1>
+        <p class="text-gray-500 text-lg mb-2">UTN-FRA (Universidad Tecnológica Nacional)</p>
+
+        <div class="flex flex-wrap gap-6 mt-6">
+            <p class="flex items-center gap-2 text-gray-500">${iconLocation}<span>Argentina, Buenos Aires, Avellaneda</span></p>
+            <p class="flex items-center gap-2 text-gray-500">${iconCalendar}<span>2024 – 2026</span></p>
+        </div>
+
+        <p class="text-teal-50 mt-4">
+            Desarrollo de software con foco en programación orientada a objetos, bases de datos y aplicaciones web full stack, complementado con metodologías y gestión de proyectos.
+        </p>
+
+        <div class="grid gap-4 mt-4 md:grid-cols-2">
+            ${techGroups.map(([name, list]) => `
+                <div>
+                    <p class="text-gray-500 text-lg">${name}</p>
+                    <div class="flex flex-wrap gap-3 mt-1">
+                        ${list.map(tech => `<span class="text-[#5146eb] text-lg">${tech}</span>`).join("")}
+                    </div>
+                </div>
+            `).join("")}
+        </div>
+    </article>
+`;
+
+
 
 
 
