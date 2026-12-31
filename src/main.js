@@ -122,7 +122,7 @@ const techGroups = [
 ];
 
 academicContainer.innerHTML = `
-    <article class="w-full max-w-3xl mx-4 border-2 border-y-gray-900 p-4">
+    <article class="w-[calc(100%-5rem)] max-w-3xl mx-4 border-2 border-y-gray-900 p-4">
         <h1 class="text-teal-50 font-bold text-xl mb-2">Tecnicatura Universitaria en Programación</h1>
         <p class="text-gray-500 text-lg mb-2">UTN-FRA (Universidad Tecnológica Nacional)</p>
 
